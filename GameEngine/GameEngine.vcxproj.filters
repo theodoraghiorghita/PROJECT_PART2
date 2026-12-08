@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="Source\Camera\camera.cpp">
+      <Filter>Source\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Globals\globals.cpp">
+      <Filter>Source\Globals</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Window\window.cpp">
+      <Filter>Source\Window</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Model\mesh.cpp">
+      <Filter>Source\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Texture\textureLoader.cpp">
+      <Filter>Source\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\main.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Shaders\shader.cpp">
+      <Filter>Source\Shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Shaders\shaderLoader.cpp">
+      <Filter>Source\Shaders</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{685f3af6-1820-4bca-bf34-f315173dc1af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Window">
+      <UniqueIdentifier>{69272c53-a76a-4830-9840-3fb2a249993e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Texture">
+      <UniqueIdentifier>{aa0c6b8f-0894-423f-b02f-1201f5883bd0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Shaders">
+      <UniqueIdentifier>{57d4e482-e812-4163-8863-3ece7ae47a5a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Model">
+      <UniqueIdentifier>{0be24cac-f2c2-4b8b-80cb-fee0ac1c49bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Globals">
+      <UniqueIdentifier>{64266607-2d38-4ea3-9e43-b77508baf099}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Camera">
+      <UniqueIdentifier>{910e0ce7-ef98-421a-bf6c-b9d3ee679828}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{26cc05ed-ace5-4ff2-be7e-e8d92e288075}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Models">
+      <UniqueIdentifier>{fe923b07-ddbc-4152-9cc2-8cfcce0d9f3e}</UniqueIdentifier>
+      <Extensions>obj;mtl</Extensions>
+    </Filter>
+    <Filter Include="Resources\Textures">
+      <UniqueIdentifier>{8b5fcf01-1bc4-4375-8b1b-017b9a572750}</UniqueIdentifier>
+      <Extensions>bmp</Extensions>
+    </Filter>
+    <Filter Include="Source\Shaders\GLSL">
+      <UniqueIdentifier>{66634fbb-eb08-4a66-8cfc-d26051d6e440}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Source\Shaders\GLSL\LightFragmentShader.frag">
+      <Filter>Source\Shaders\GLSL</Filter>
+    </None>
+    <None Include="Source\Shaders\GLSL\LightVertexShader.vert">
+      <Filter>Source\Shaders\GLSL</Filter>
+    </None>
+    <None Include="Source\Shaders\GLSL\SimpleFragmentShader.frag">
+      <Filter>Source\Shaders\GLSL</Filter>
+    </None>
+    <None Include="Source\Shaders\GLSL\SimpleVertexShader.vert">
+      <Filter>Source\Shaders\GLSL</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Source\Globals\globals.hpp">
+      <Filter>Source\Globals</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Window\window.hpp">
+      <Filter>Source\Window</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Camera\camera.hpp">
+      <Filter>Source\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\mesh.hpp">
+      <Filter>Source\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\vertex.hpp">
+      <Filter>Source\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Texture\textureLoader.hpp">
+      <Filter>Source\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Texture\texture.hpp">
+      <Filter>Source\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Model\objLoader.hpp">
+      <Filter>Source\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Shaders\shader.hpp">
+      <Filter>Source\Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Shaders\shaderLoader.hpp">
+      <Filter>Source\Shaders</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
